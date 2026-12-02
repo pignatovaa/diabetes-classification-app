@@ -106,7 +106,7 @@ Users can enter the patient's information and get a prediction along with the es
 
 ### Streamlit Application Link
 
-[Insert Streamlit application link here]
+https://diabetes-classification-group5.streamlit.app
 
 ### How to Use the Application
 
