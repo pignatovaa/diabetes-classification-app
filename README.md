@@ -87,7 +87,7 @@ The following evaluation metrics were used:
 
 ### Confusion Matrix
 
-![Confusion matrix](figures/confusion_matrix.png)
+<img src="figures/confusion_matrix.png" alt="Confusion matrix" width="400">
 
 | | Predicted No Diabetes | Predicted Diabetes |
 |---|---|---|
