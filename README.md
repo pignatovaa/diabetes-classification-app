@@ -100,7 +100,7 @@ The model found 38 of the 54 patients with diabetes and correctly classified 75 
 
 ### Application Overview
 
-The Diabetes Risk Classification application is a web-based application created using Streamlit. It uses the Logistic Regression model trained on the Pima Indians Diabetes dataset to predict whether a patient is classified as having diabetes based on their health information.
+The Diabetes Risk Classification application is a web-based application created using Streamlit. It uses the Logistic Regression model trained on the Pima Indians Diabetes dataset to predict whether a patient has diabetes based on their health information.
 
 Users can enter the patient's information and get a prediction along with the estimated probability of diabetes.
 
@@ -129,9 +129,9 @@ The application requires the following information:
 | Insulin | 2-hour serum insulin (µU/mL). |
 | BMI | Body Mass Index (kg/m²). |
 | Diabetes Pedigree Function | A score related to the patient's family history of diabetes. |
-| Age | Patient's age in years. |
+| Age | Patient's age in years (21 or older). |
 
-**Note:** For Glucose, Blood Pressure, Skin Thickness, Insulin, and BMI, entering 0 will be treated as a missing value and replaced with the median from the training data. Pregnancies can be entered as 0 since it is a valid value.
+**Note:** For Glucose, Blood Pressure, Skin Thickness, Insulin, and BMI, entering 0 will be treated as a missing value and replaced with the median from the training data. Pregnancies can be entered as 0 since it is a valid value. The application accepts only patients aged 21 or older, because the model was trained on women in that age group.
 
 ### Prediction Results
 
