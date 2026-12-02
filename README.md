@@ -146,6 +146,13 @@ The application also displays the estimated probability of diabetes as a percent
 
 This application is for educational purposes only. The predictions are based on the trained Machine Learning model and should not be considered a medical diagnosis. Users should consult a healthcare professional for proper medical advice and assessment.
 
+## Run Locally
+
+```bash
+pip install -r requirements.txt
+streamlit run classification_app.py
+```
+
 ## Project Files
 
 | File | Description |
