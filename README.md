@@ -115,10 +115,11 @@ https://diabetes-classification-group5.streamlit.app
 3. Fill in all eight required input fields.
 4. Click the **Predict** button.
 5. The application will display the prediction result and the estimated probability of diabetes.
+6. If user requires a new prediction for a different set of inputs, clicking the clear function will reset the values to 0.
 
 ### Input Features
 
-The application requires the following information:
+Similar to the input features within the dataset, the application requires the following information:
 
 | Feature | Description |
 |---|---|
@@ -140,7 +141,7 @@ After clicking Predict, the application will display one of two results:
 - **Diabetes:** The model predicts that the patient belongs to the diabetes class.
 - **No Diabetes:** The model predicts that the patient belongs to the non-diabetes class.
 
-The application also displays the estimated probability of diabetes as a percentage, along with a progress bar to make the result easier to understand.
+The application also displays the estimated probability of diabetes as a percentage, along with a progress bar that signifies the percentage (i.e.the probability of the patient having diabetes according to the dataset trained).
 
 ### Disclaimer
 
