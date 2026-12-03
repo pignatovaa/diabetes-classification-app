@@ -96,6 +96,14 @@ The following evaluation metrics were used:
 
 The model found 38 of the 54 patients with diabetes and correctly classified 75 of the 100 patients without it. It missed 16 patients with diabetes, so the application should not be used as a diagnosis. The test set is small (154 patients), so results on other patients may differ.
 
+### Feature Importance
+
+<img src="figures/feature_importance.png" alt="Logistic Regression coefficients" width="500">
+
+The chart shows the Logistic Regression coefficients. The features were standardized, so a longer bar means a stronger effect on the prediction. Red bars increase the estimated probability of diabetes and blue bars decrease it.
+
+Glucose has the strongest effect, about 1.7 times larger than BMI, which comes second. Pregnancies, DiabetesPedigreeFunction and Age also increase the probability. Insulin, BloodPressure and SkinThickness have almost no effect, partly because many Insulin and SkinThickness values were missing and partly because they carry much of the same information as Glucose and BMI.
+
 ## Streamlit Application
 
 ### Application Overview
