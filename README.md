@@ -87,7 +87,7 @@ The following evaluation metrics were used:
 
 ### Confusion Matrix
 
-<img src="figures/confusion_matrix.png" alt="Confusion matrix" width="400">
+<img src="figures/confusion_matrix.png" alt="Confusion matrix" width="500">
 
 | | Predicted No Diabetes | Predicted Diabetes |
 |---|---|---|
@@ -98,7 +98,7 @@ The model found 38 of the 54 patients with diabetes and correctly classified 75 
 
 ### Feature Importance
 
-<img src="figures/feature_importance.png" alt="Logistic Regression coefficients" width="500">
+<img src="figures/feature_importance.png" alt="Logistic Regression coefficients" width="600">
 
 The chart shows the Logistic Regression coefficients. The features were standardized, so a longer bar means a stronger effect on the prediction. Red bars increase the estimated probability of diabetes and blue bars decrease it.
 
